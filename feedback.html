@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>反馈 · ExamFlow 资料小程序</title>
 <meta name="description" content="向 ExamFlow 资料小程序提交问题与建议：QQ 邮箱、Gmail 或 GitHub Issues。邮件主题以【资料小程序】开头，作者已设自动星标必看。">
+<!-- WIP 站点策略：上线前不参与搜索引擎索引（恢复方法见 README「上线时恢复索引」） -->
+<meta name="robots" content="noindex,follow">
 <style>
 /* ============ 设计系统：沿用 index.html 的品牌色板与卡片语言 ============ */
 :root{
@@ -12,14 +14,16 @@
   --card:#FFFFFF;
   --ink:#101828;
   --ink-2:#475467;
-  --ink-3:#98A2B3;
+  --ink-3:#626E80;
   --line:#EAECF3;
   --brand:#4F46E5;
   --brand-2:#7C3AED;
   --brand-deep:#312E81;
   --brand-soft:#EEF2FF;
   --ok:#12B76A;
+  --ok-strong:#0E6B3F;
   --warn:#F59E0B;
+  --warn-strong:#B54708;
   --radius:20px;
   --radius-s:12px;
   --shadow-1:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.06);
@@ -143,10 +147,10 @@ footer.page-foot{
   text-align:center;color:var(--ink-3);
   font-size:13px;margin-top:36px;line-height:1.8;
 }
-footer.page-foot a{color:var(--ink-2)}
+footer.page-foot a{color:var(--ink-2);display:inline-block;padding:3px 0}
 footer.page-foot a:hover{color:var(--brand)}
 
-.copy-ok{color:var(--ok) !important;border-color:var(--ok) !important}
+.copy-ok{color:var(--ok-strong) !important;border-color:var(--ok-strong) !important}
 
 @media (max-width:560px){
   .btn{flex:1 1 auto}
@@ -155,7 +159,26 @@ footer.page-foot a:hover{color:var(--brand)}
   .email-row .btnrow{width:100%}
 }
 </style>
-  <link rel="canonical" href="https://yangfanwudi.github.io/ziliao-mini-site/feedback.html">
+  <link rel="canonical" href="https://exam.vocabfan.online/feedback.html">
+<meta name="theme-color" content="#F5F6FA">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ExamFlow 资料小程序">
+<meta property="og:title" content="反馈 · ExamFlow 资料小程序">
+<meta property="og:description" content="向 ExamFlow 资料小程序提交问题与建议：QQ 邮箱、Gmail 或 GitHub Issues。邮件主题以【资料小程序】开头，作者已设自动星标必看。">
+<meta property="og:url" content="https://exam.vocabfan.online/feedback.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://exam.vocabfan.online/assets/og-cover.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="683">
+<meta property="og:image:alt" content="ExamFlow 资料小程序 · 开发中的微信考培刷题小程序">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://exam.vocabfan.online/assets/og-cover.jpg">
+<meta name="twitter:title" content="反馈 · ExamFlow 资料小程序">
+<meta name="twitter:description" content="向 ExamFlow 资料小程序提交问题与建议：QQ 邮箱、Gmail 或 GitHub Issues。邮件主题以【资料小程序】开头，作者已设自动星标必看。">
 </head>
 <body>
   <div class="wrap">
@@ -279,14 +302,14 @@ footer.page-foot a:hover{color:var(--brand)}
       <p style="margin:0"><a href="index.html">© <span id="year">2026</span> ExamFlow · 资料小程序</a></p>
       <style>
     .xfl{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem 1rem;margin:.8rem 0 0;padding:0;font-size:.85rem;line-height:1.7}
-    .xfl a{color:inherit;opacity:.78;text-decoration:none;border-bottom:1px solid currentColor}
-    .xfl a:hover,.xfl a:focus-visible{opacity:1}
+    .xfl a{display:inline-block;color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding:2px 0}
+    .xfl a:hover,.xfl a:focus-visible{color:var(--brand)}
     @media(max-width:420px){.xfl{font-size:.78rem;gap:.3rem .8rem}}
   </style>
   <nav class="xfl" aria-label="关于与更多作品 / About and more">
     <a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span></a>
     <a href="privacy.html"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
-    <a href="https://yangfanwudi.github.io/"><span data-lang="zh">全部作品</span><span data-lang="en">All projects</span></a>
+    <a href="https://hub.vocabfan.online/"><span data-lang="zh">全部作品</span><span data-lang="en">All projects</span></a>
   </nav>
 </footer>
   </div>

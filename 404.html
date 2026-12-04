@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>页面不存在 · ExamFlow 资料小程序 | 404</title>
+<meta name="description" content="ExamFlow 资料小程序介绍站：你访问的页面不存在，可返回首页或前往反馈页。The page you requested does not exist on this site.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#F5F6FA">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--bg:#F5F6FA;--card:#FFFFFF;--ink:#101828;--ink-2:#475467;--ink-3:#626E80;--line:#EAECF3;--brand:#4F46E5;--brand-2:#7C3AED;--brand-soft:#EEF2FF;--radius:20px;--radius-s:12px;
+--shadow-1:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.06);
+--font:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue","Microsoft YaHei",sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;min-height:100vh}
+html[data-lang="zh"] [data-lang="en"],html[data-lang="en"] [data-lang="zh"]{display:none !important}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:640px;margin:0 auto;padding:64px 24px 48px}
+.code{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:6px 14px;display:inline-block;margin-bottom:18px}
+h1{font-size:clamp(30px,5vw,40px);line-height:1.2;letter-spacing:-.01em;margin-bottom:12px}
+p{color:var(--ink-2);margin-bottom:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-1);padding:28px;margin-top:26px}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;border-radius:12px;font-weight:600;font-size:15px;padding:11px 22px;text-decoration:none}
+.btn-primary{background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);color:#fff}
+.btn-plain{border:1.5px solid var(--line);color:var(--ink-2);background:#fff}
+.btn:hover{text-decoration:none}
+.foot{text-align:center;color:var(--ink-3);font-size:13px;margin-top:34px}
+.foot a{color:var(--ink-2);display:inline-block;padding:1px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="code">404</span>
+  <h1><span data-lang="zh">页面不存在</span><span data-lang="en">Page not found</span></h1>
+  <p><span data-lang="zh">这里是 ExamFlow 资料小程序的介绍站（开发中）。你访问的地址在本站不存在——可能已被移动，或链接有误。</span>
+     <span data-lang="en">This is the introduction site for ExamFlow, a quiz mini program in development. The address you opened does not exist here — it may have moved, or the link may be wrong.</span></p>
+  <div class="card">
+    <p><span data-lang="zh">可以从这几个入口继续：</span><span data-lang="en">You can continue from these entry points:</span></p>
+    <div class="links">
+      <a class="btn btn-primary" href="index.html"><span data-lang="zh">返回首页</span><span data-lang="en">Back to home</span></a>
+      <a class="btn btn-plain" href="feedback.html"><span data-lang="zh">反馈与建议</span><span data-lang="en">Feedback</span></a>
+    </div>
+  </div>
+  <p class="foot">© <span id="year">2026</span> ExamFlow · <a href="index.html"><span data-lang="zh">资料小程序</span><span data-lang="en">Mini Program</span></a></p>
+</div>
+<script>
+document.getElementById('year').textContent = String(new Date().getFullYear());
+(function () {
+  try {
+    var saved = localStorage.getItem('examflow-site-lang');
+    if (saved === 'en' || saved === 'zh') document.documentElement.setAttribute('data-lang', saved);
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>

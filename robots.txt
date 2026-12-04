@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yangfanwudi.github.io/ziliao-mini-site/sitemap.xml
+# 站点为 WIP 介绍页：全部页面带 <meta name="robots" content="noindex,follow">，
+# 故暂不提供 sitemap（恢复索引步骤见 README「上线时恢复索引」）

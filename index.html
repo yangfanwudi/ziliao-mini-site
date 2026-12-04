@@ -6,15 +6,24 @@
 <title>ExamFlow 资料小程序 · AI 考培刷题，开发中</title>
 <meta name="description" content="ExamFlow 是一款开发中的微信考培刷题小程序：试卷自动切片入库、AI 变造命题、双盲校验、错题本与一键举一反三，题库已覆盖 16 个考种、1452 道题。">
 <meta name="author" content="ExamFlow Project">
+<!-- WIP 站点策略：上线前不参与搜索引擎索引（恢复方法见 README「上线时恢复索引」） -->
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#F5F6FA">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ExamFlow 资料小程序">
 <meta property="og:title" content="ExamFlow 资料小程序 · AI 考培刷题，开发中">
 <meta property="og:description" content="试卷自动切片入库、AI 变造命题、双盲校验、错题本与一键举一反三——开发中的微信考培刷题小程序，题库已覆盖 16 个考种、1452 道题。">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:image" content="https://yangfanwudi.github.io/ziliao-mini-site/assets/og-cover.jpg">
+<meta property="og:image" content="https://exam.vocabfan.online/assets/og-cover.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="683">
+<meta property="og:image:alt" content="ExamFlow 资料小程序 · 开发中的微信考培刷题小程序">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://yangfanwudi.github.io/ziliao-mini-site/assets/og-cover.jpg">
+<meta name="twitter:image" content="https://exam.vocabfan.online/assets/og-cover.jpg">
 <meta name="twitter:title" content="ExamFlow 资料小程序 · AI 考培刷题，开发中">
 <meta name="twitter:description" content="试卷自动切片入库、AI 变造命题、双盲校验、错题本与一键举一反三——开发中的微信考培刷题小程序，题库已覆盖 16 个考种、1452 道题。">
 <script type="application/ld+json">
@@ -36,15 +45,17 @@
   --card:#FFFFFF;
   --ink:#101828;
   --ink-2:#475467;
-  --ink-3:#98A2B3;
+  --ink-3:#626E80;
   --line:#EAECF3;
   --brand:#4F46E5;
   --brand-2:#7C3AED;
   --brand-deep:#312E81;
   --brand-soft:#EEF2FF;
   --ok:#12B76A;
+  --ok-strong:#0E6B3F;
   --ok-soft:#E9F9F0;
   --warn:#F59E0B;
+  --warn-strong:#B54708;
   --warn-soft:#FEF6E7;
   --radius:20px;
   --radius-s:12px;
@@ -219,7 +230,7 @@ h2{font-size:clamp(26px,4vw,36px);line-height:1.25;letter-spacing:-.01em}
   background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);
   color:#fff;font-size:11.5px;font-weight:600;
 }
-.phone-cap{font-size:12px;color:rgba(255,255,255,.6);text-align:center;max-width:300px;line-height:1.6}
+.phone-cap{font-size:12px;color:#fff;text-align:center;max-width:300px;line-height:1.6}
 
 /* ============ 特性卡片 ============ */
 .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -239,9 +250,9 @@ h2{font-size:clamp(26px,4vw,36px);line-height:1.25;letter-spacing:-.01em}
 .feature p{color:var(--ink-2);font-size:14.5px}
 .feature .mini-tag{
   display:inline-block;margin-top:14px;font-size:11.5px;font-weight:600;
-  color:var(--warn);background:var(--warn-soft);border-radius:999px;padding:4px 11px;
+  color:var(--warn-strong);background:var(--warn-soft);border-radius:999px;padding:4px 11px;
 }
-.feature .mini-tag.ok{color:var(--ok);background:var(--ok-soft)}
+.feature .mini-tag.ok{color:var(--ok-strong);background:var(--ok-soft)}
 
 /* ============ 流水线 ============ */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
@@ -292,7 +303,7 @@ h2{font-size:clamp(26px,4vw,36px);line-height:1.25;letter-spacing:-.01em}
   padding:6px 12px;border-radius:999px;
 }
 .tag-type{background:var(--brand-soft);color:var(--brand)}
-.tag-subject{background:var(--ok-soft);color:var(--ok)}
+.tag-subject{background:var(--ok-soft);color:var(--ok-strong)}
 .tag-kp{background:#FFF6E9;color:#B54708}
 .quiz-body{padding:26px}
 .quiz-stem{font-size:17px;line-height:1.8;font-weight:500}
@@ -351,8 +362,8 @@ h2{font-size:clamp(26px,4vw,36px);line-height:1.25;letter-spacing:-.01em}
   background:var(--card);border:1px solid var(--line);border-radius:16px;
   padding:18px 20px;box-shadow:var(--shadow-1);
 }
-.src h4{font-size:15px;margin-bottom:5px}
-.src h4 span{color:var(--ink-3);font-weight:500;font-size:12.5px;margin-left:6px}
+.src h3{font-size:15px;margin-bottom:5px}
+.src h3 span{color:var(--ink-3);font-weight:500;font-size:12.5px;margin-left:6px}
 .src p{font-size:13.5px;color:var(--ink-2)}
 .cat-chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
 .cat-chip{
@@ -390,14 +401,14 @@ h2{font-size:clamp(26px,4vw,36px);line-height:1.25;letter-spacing:-.01em}
   font-variant-numeric:tabular-nums;margin-bottom:5px;
 }
 .tl-item.now .tl-date{color:#B45309;background:var(--warn-soft)}
-.tl-item h4{font-size:15.5px;margin-bottom:3px}
+.tl-item h3{font-size:15.5px;margin-bottom:3px}
 .tl-item p{font-size:13.5px;color:var(--ink-2)}
 .plan-list,.bound-list{display:grid;gap:14px}
 .plan{
   background:var(--card);border:1px solid var(--line);border-radius:16px;
   padding:17px 20px;box-shadow:var(--shadow-1);
 }
-.plan h4{font-size:15px;margin-bottom:4px}
+.plan h3{font-size:15px;margin-bottom:4px}
 .plan p{font-size:13.5px;color:var(--ink-2)}
 .plan .ico{margin-right:8px}
 .bound{
@@ -411,7 +422,7 @@ h2{font-size:clamp(26px,4vw,36px);line-height:1.25;letter-spacing:-.01em}
 /* ============ 技术栈 ============ */
 .tech{padding-top:0}
 .tech-row{margin-bottom:18px}
-.tech-row h4{font-size:14px;color:var(--ink-2);margin-bottom:10px;font-weight:600}
+.tech-row h3{font-size:14px;color:var(--ink-2);margin-bottom:10px;font-weight:600}
 .chips{display:flex;flex-wrap:wrap;gap:9px}
 .chip{
   font-size:13px;color:var(--ink);background:var(--card);
@@ -426,7 +437,7 @@ footer{background:#101828;color:#98A2B3;padding:52px 0 40px}
 .foot-brand{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:10px}
 .foot-brand .brand-mark{width:30px;height:30px;border-radius:9px;font-size:12px}
 .foot-brand b{color:#fff;font-size:17px}
-.foot-brand small{color:#667085;font-size:12px}
+.foot-brand small{color:#98A2B3;font-size:12px}
 .foot-desc{max-width:560px;margin:0 auto 26px;font-size:13.5px;line-height:1.8}
 .foot-made{
   color:#E0E2EA;font-size:14px;font-weight:600;letter-spacing:.02em;
@@ -492,14 +503,14 @@ html.js .reveal.in{opacity:1;transform:none}
   .quiz-top{padding:14px 20px}
 }
 </style>
-  <link rel="canonical" href="https://yangfanwudi.github.io/ziliao-mini-site/">
-  <meta property="og:url" content="https://yangfanwudi.github.io/ziliao-mini-site/">
+  <link rel="canonical" href="https://exam.vocabfan.online/">
+  <meta property="og:url" content="https://exam.vocabfan.online/">
 </head>
 <body id="top">
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="#top" aria-label="ExamFlow">
+    <a class="brand" href="#top">
       <span class="brand-mark">EF</span>
       <span class="brand-name">ExamFlow<small><span data-lang="zh">资料小程序</span><span data-lang="en">Mini Program</span></small></span>
     </a>
@@ -509,7 +520,7 @@ html.js .reveal.in{opacity:1;transform:none}
       <a href="#bank"><span data-lang="zh">题库样例</span><span data-lang="en">Bank</span></a>
       <a href="#status"><span data-lang="zh">开发状态</span><span data-lang="en">Status</span></a>
     </nav>
-    <button class="lang-btn" id="langToggle" type="button" onclick="switchLang()" aria-label="Switch to English">EN</button>
+    <button class="lang-btn" id="langToggle" type="button" onclick="switchLang()" aria-label="EN · 切换到英文 / Switch to English">EN</button>
   </div>
 </header>
 
@@ -848,22 +859,22 @@ html.js .reveal.in{opacity:1;transform:none}
 
       <div class="src-cards reveal">
         <article class="src">
-          <h4>LogiQA<span>GitHub 开源数据集</span></h4>
+          <h3>LogiQA<span>GitHub 开源数据集</span></h3>
           <p><span data-lang="zh">公务员行测逻辑推理真题数据集（约 8700 题），已写好转换器接通并导入 1000+ 题。</span>
           <span data-lang="en">Open dataset of civil-service logical-reasoning questions (~8,700); a converter is wired up and 1,000+ questions already imported.</span></p>
         </article>
         <article class="src">
-          <h4>GAOKAO-Bench<span>GitHub 开源数据集</span></h4>
+          <h3>GAOKAO-Bench<span>GitHub 开源数据集</span></h3>
           <p><span data-lang="zh">2010–2022 高考真题集；已导入高考数学真题 50 题、高考物理真题 50 题，均带真题解析。</span>
           <span data-lang="en">2010–2022 gaokao papers; 50 real math questions and 50 real physics questions imported, each with its official-style analysis.</span></p>
         </article>
         <article class="src">
-          <h4>CMMLU<span>大学学科评测集</span></h4>
+          <h3>CMMLU<span>大学学科评测集</span></h3>
           <p><span data-lang="zh">已映射 6 个学科：高等数学、大学物理、计算机综合、机器学习、考研政治，logical 并入行测逻辑真题（按题干去重）。</span>
           <span data-lang="en">Six subjects mapped in: calculus, college physics, CS fundamentals, machine learning and postgrad politics, with logical merged into the civil-service logic type (deduplicated by stem).</span></p>
         </article>
         <article class="src">
-          <h4><span data-lang="zh">自建样例卷与演示种子</span><span data-lang="en">Self-built papers &amp; seeds</span></h4>
+          <h3><span data-lang="zh">自建样例卷与演示种子</span><span data-lang="en">Self-built papers &amp; seeds</span></h3>
           <p><span data-lang="zh">考研、四六级、行测、高等数学、数据结构、大学生竞赛、软考架构师等科目的自建模拟卷与演示种子题。</span>
           <span data-lang="en">Hand-built mock papers and demo seed questions across postgrad entrance, CET, civil service, calculus, data structures, student contests and the software-architect exam.</span></p>
         </article>
@@ -910,37 +921,37 @@ html.js .reveal.in{opacity:1;transform:none}
       <div class="timeline reveal" aria-label="进度时间线 / Progress timeline">
         <div class="tl-item">
           <span class="tl-date">10-02</span>
-          <h4><span data-lang="zh">全栈基线</span><span data-lang="en">Full-stack baseline</span></h4>
+          <h3><span data-lang="zh">全栈基线</span><span data-lang="en">Full-stack baseline</span></h3>
           <p><span data-lang="zh">FastAPI 后端流水线 + 小程序三个页面，端到端冒烟自检通过。</span>
           <span data-lang="en">FastAPI pipeline backend + three mini-program pages, with the end-to-end smoke test passing.</span></p>
         </div>
         <div class="tl-item">
           <span class="tl-date">10-02</span>
-          <h4><span data-lang="zh">富文本渲染</span><span data-lang="en">Rich rendering</span></h4>
+          <h3><span data-lang="zh">富文本渲染</span><span data-lang="en">Rich rendering</span></h3>
           <p><span data-lang="zh">接入 towxml 渲染题干与详解，LaTeX 离线转 Unicode，Markdown 完整排版。</span>
           <span data-lang="en">towxml integrated for stems and analyses, LaTeX converted offline to Unicode, full Markdown layout.</span></p>
         </div>
         <div class="tl-item">
           <span class="tl-date">10-04</span>
-          <h4><span data-lang="zh">全考种覆盖</span><span data-lang="en">Full exam-type coverage</span></h4>
+          <h3><span data-lang="zh">全考种覆盖</span><span data-lang="en">Full exam-type coverage</span></h3>
           <p><span data-lang="zh">新增 8 考种 84 题样例卷，首页按分类关键词自动归类的考种导航上线。</span>
           <span data-lang="en">Sample papers for 8 more subjects (84 questions) and keyword-based category navigation on the home page.</span></p>
         </div>
         <div class="tl-item">
           <span class="tl-date">10-04</span>
-          <h4><span data-lang="zh">真题数据供给</span><span data-lang="en">Real-question supply</span></h4>
+          <h3><span data-lang="zh">真题数据供给</span><span data-lang="en">Real-question supply</span></h3>
           <p><span data-lang="zh">接入 LogiQA 数据集转换器，并沉淀了一份真题获取渠道指南（官方 / 开源数据集 / 社区）。</span>
           <span data-lang="en">LogiQA dataset converter connected, plus a written sourcing guide (official / open datasets / community channels).</span></p>
         </div>
         <div class="tl-item">
           <span class="tl-date">10-04</span>
-          <h4><span data-lang="zh">UI 与导出升级</span><span data-lang="en">UI &amp; export upgrade</span></h4>
+          <h3><span data-lang="zh">UI 与导出升级</span><span data-lang="en">UI &amp; export upgrade</span></h3>
           <p><span data-lang="zh">三页设计系统 token 化重做（配色 / 卡片 / 选项 / 导航），新增 PDF 试卷导出（中文字体内嵌）。</span>
           <span data-lang="en">All three pages restyled on a tokenized design system (colors, cards, options, nav), and PDF paper export added with an embedded Chinese font.</span></p>
         </div>
         <div class="tl-item now">
           <span class="tl-date"><span data-lang="zh">当前</span><span data-lang="en">Now</span></span>
-          <h4><span data-lang="zh">本地开发与联调中</span><span data-lang="en">In local development</span></h4>
+          <h3><span data-lang="zh">本地开发与联调中</span><span data-lang="en">In local development</span></h3>
           <p><span data-lang="zh">题库已积累 16 考种 1452 题；继续打磨体验、扩充题库，为上线做准备。</span>
           <span data-lang="en">The bank has grown to 16 exam types and 1,452 questions; polishing experience and expanding content while preparing for release.</span></p>
         </div>
@@ -950,17 +961,17 @@ html.js .reveal.in{opacity:1;transform:none}
         <h3 class="side-h"><span data-lang="zh">接下来的计划</span><span data-lang="en">What's next</span></h3>
         <div class="plan-list">
           <div class="plan">
-            <h4><span class="ico" aria-hidden="true">🗺️</span><span data-lang="zh">间隔重复复习调度</span><span data-lang="en">Spaced-repetition scheduling</span></h4>
+            <h3><span class="ico" aria-hidden="true">🗺️</span><span data-lang="zh">间隔重复复习调度</span><span data-lang="en">Spaced-repetition scheduling</span></h3>
             <p><span data-lang="zh">引入 SM-2 / FSRS 算法（参考 open-spaced-repetition 开源实现），按遗忘曲线自动安排每日错题复习队列。</span>
             <span data-lang="en">Adopt SM-2 / FSRS (following the open-spaced-repetition implementations) to schedule a daily wrong-question review queue along the forgetting curve.</span></p>
           </div>
           <div class="plan">
-            <h4><span class="ico" aria-hidden="true">🗺️</span><span data-lang="zh">更多开源数据集</span><span data-lang="en">More open datasets</span></h4>
+            <h3><span class="ico" aria-hidden="true">🗺️</span><span data-lang="zh">更多开源数据集</span><span data-lang="en">More open datasets</span></h3>
             <p><span data-lang="zh">按渠道指南陆续接入 LogiQA 2.0（中英双语 ~15k 题）、AGIEval、RACE、C-Eval 等数据集。</span>
             <span data-lang="en">Following the sourcing guide: LogiQA 2.0 (bilingual, ~15k), AGIEval, RACE, C-Eval and more.</span></p>
           </div>
           <div class="plan">
-            <h4><span class="ico" aria-hidden="true">🗺️</span><span data-lang="zh">上线发布</span><span data-lang="en">Public release</span></h4>
+            <h3><span class="ico" aria-hidden="true">🗺️</span><span data-lang="zh">上线发布</span><span data-lang="en">Public release</span></h3>
             <p><span data-lang="zh">真实 LLM 模式的服务化部署、域名与 HTTPS，以及小程序提审发布。</span>
             <span data-lang="en">Production deployment for real-LLM mode, domain and HTTPS, then submitting the mini program for review and release.</span></p>
           </div>
@@ -996,19 +1007,19 @@ html.js .reveal.in{opacity:1;transform:none}
       <h2 id="tech-h"><span data-lang="zh">一套朴素可靠的技术选型</span><span data-lang="en">A deliberately boring, dependable stack</span></h2>
     </div>
     <div class="tech-row reveal">
-      <h4><span data-lang="zh">后端</span><span data-lang="en">Backend</span></h4>
+      <h3><span data-lang="zh">后端</span><span data-lang="en">Backend</span></h3>
       <div class="chips">
         <span class="chip">Python 3.10+</span><span class="chip">FastAPI</span><span class="chip">SQLite</span><span class="chip">SQLAlchemy</span><span class="chip">Pydantic v2</span><span class="chip">httpx</span><span class="chip">pymupdf</span><span class="chip">json-repair</span><span class="chip">reportlab</span>
       </div>
     </div>
     <div class="tech-row reveal">
-      <h4><span data-lang="zh">小程序</span><span data-lang="en">Mini program</span></h4>
+      <h3><span data-lang="zh">小程序</span><span data-lang="en">Mini program</span></h3>
       <div class="chips">
         <span class="chip"><span data-lang="zh">微信原生 WXML / WXSS / JS</span><span data-lang="en">Native WXML / WXSS / JS</span></span><span class="chip">towxml 3</span><span class="chip"><span data-lang="zh">LaTeX → Unicode 离线转换</span><span data-lang="en">Offline LaTeX → Unicode</span></span>
       </div>
     </div>
     <div class="tech-row reveal">
-      <h4><span data-lang="zh">质量保障</span><span data-lang="en">Quality</span></h4>
+      <h3><span data-lang="zh">质量保障</span><span data-lang="en">Quality</span></h3>
       <div class="chips">
         <span class="chip">smoke_test.py <span data-lang="zh">端到端冒烟自检</span><span data-lang="en">end-to-end smoke test</span></span>
         <span class="chip">tests/rich_smoke.js <span data-lang="zh">渲染层冒烟测试</span><span data-lang="en">render-layer smoke test</span></span>
@@ -1037,14 +1048,14 @@ html.js .reveal.in{opacity:1;transform:none}
   </div>
   <style>
     .xfl{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem 1rem;margin:.8rem 0 0;padding:0;font-size:.85rem;line-height:1.7}
-    .xfl a{color:inherit;opacity:.78;text-decoration:none;border-bottom:1px solid currentColor}
+    .xfl a{display:inline-block;color:inherit;opacity:.78;text-decoration:none;border-bottom:1px solid currentColor;padding:2px 0}
     .xfl a:hover,.xfl a:focus-visible{opacity:1}
     @media(max-width:420px){.xfl{font-size:.78rem;gap:.3rem .8rem}}
   </style>
   <nav class="xfl" aria-label="关于与更多作品 / About and more">
     <a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span></a>
     <a href="privacy.html"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
-    <a href="https://yangfanwudi.github.io/"><span data-lang="zh">全部作品</span><span data-lang="en">All projects</span></a>
+    <a href="https://hub.vocabfan.online/"><span data-lang="zh">全部作品</span><span data-lang="en">All projects</span></a>
   </nav>
 </footer>
 
@@ -1060,7 +1071,7 @@ var I18N_META = {
   zh: {
     title: "ExamFlow 资料小程序 · AI 考培刷题，开发中",
     desc: "ExamFlow 是一款开发中的微信考培刷题小程序：试卷自动切片入库、AI 变造命题、双盲校验、错题本与一键举一反三，题库已覆盖 16 个考种、1452 道题。",
-    toggleLabel: "切换到英文 / Switch to English",
+    toggleLabel: "EN · 切换到英文 / Switch to English",
     langAttr: "zh-CN"
   },
   en: {
