@@ -18,9 +18,9 @@ AI 变造命题 + 双盲校验、错题本与「一键举一反三」。本仓�
 
 | 桌面（1280×800） | 移动（390×844，微信小程序视口等价） |
 | --- | --- |
-| ![首页桌面](assets/readme-home-desktop.png) | ![首页移动](assets/readme-home-mobile.png) |
+| ![首页桌面](https://cdn.jsdelivr.net/gh/yangfanwudi/ziliao-mini-site@a44cbc52777ef65e787bf1c836b3750263d811c4/assets/readme-home-desktop.png) | ![首页移动](https://cdn.jsdelivr.net/gh/yangfanwudi/ziliao-mini-site@a44cbc52777ef65e787bf1c836b3750263d811c4/assets/readme-home-mobile.png) |
 
-反馈页：![反馈页桌面](assets/readme-feedback-desktop.png)
+反馈页：![反馈页桌面](https://cdn.jsdelivr.net/gh/yangfanwudi/ziliao-mini-site@a44cbc52777ef65e787bf1c836b3750263d811c4/assets/readme-feedback-desktop.png)
 
 截图为 2026-12-03 用 Chrome DevTools Protocol（headless，`Emulation.setDeviceMetricsOverride`
 移动仿真）对本仓内容渲染后截取的真实页面，非设计稿。
